@@ -28,7 +28,7 @@ Add the scoped registries to your project `Packages/manifest.json`:
   },
   {
     "name": "WTFGames",
-    "url": "http://18.195.169.73:4873/",
+    "url": "https://upm.wtfgames.com.ua/",
     "scopes": ["com.wtfgames"]
   }
 ]
@@ -37,7 +37,7 @@ Add the scoped registries to your project `Packages/manifest.json`:
 Then add the dependency:
 
 ```json
-"com.wtfgames.hephaestus.scenes": "1.2.3"
+"com.wtfgames.hephaestus.scenes": "1.2.4"
 ```
 
 ## Usage
