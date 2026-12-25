@@ -65,3 +65,10 @@ Scenes referenced in the config must also be added to **Build Settings**, otherw
 
 - The public API is coupled to the built-in `SceneManager` (`AsyncOperation` return types); Addressables-based loading is not supported.
 - Enum values are generated from the key list order — do not remove or reorder keys after configs and code depend on them.
+
+## License
+
+Copyright (C) 2021-2026 Serhii Chechui (WTFGames).
+
+Hephaestus Scenes is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.
