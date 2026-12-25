@@ -2,7 +2,7 @@ name: NPM Publish on Release
 
 on:
   release:
-    types: [created]
+    types: [published]
 
 jobs:
   publish:
@@ -17,8 +17,9 @@ jobs:
         with:
           node-version: '20'
 
+      # The token must be for the registry in package.json's publishConfig.
       - name: Authenticate with Verdaccio
-        run: echo "//18.195.169.73:4873/:_authToken=${VERDACCIO_TOKEN}" >> ~/.npmrc
+        run: echo "//upm.wtfgames.com.ua/:_authToken=${VERDACCIO_TOKEN}" >> ~/.npmrc
         env:
           VERDACCIO_TOKEN: ${{ secrets.VERDACCIO_TOKEN }}
 
