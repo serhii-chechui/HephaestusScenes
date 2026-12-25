@@ -1,10 +1,17 @@
 # Changelog
 
-## [Unreleased]
+## [1.2.4] - 2026-12-25
 
 ### Changed
 
 - Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
+- Publish to `https://upm.wtfgames.com.ua/`.
+
+### docs
+- The installation instructions use the `https` registry address.
+
+### ci
+- The publish workflow runs on the GitHub release `published` event instead of `created`.
 
 ## [1.2.3] - 2026-07-06
 
